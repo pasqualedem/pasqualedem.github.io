@@ -1,14 +1,55 @@
 ## News
-- **[February 2026]** I defended my PhD thesis "Sustainable Computer Vision Techniques in Sustainable Domains", completing my PhD in Computer Science and Mathematics.
-- **[December 2025]** New preprint on Few-Shot Segmentation: "DistillFSS: Synthesizing Few-Shot Knowledge into a Lightweight Segmentation Model" is now available: [Webpage](https://pasqualedem.github.io/DistillFSS/), [arXiv](https://arxiv.org/abs/2512.05613), [Code](https://github.com/pasqualedem/DistillFSS)
-- **[November 2025]** New preprint on Interpretable Few-Shot Segmentation: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design" is now available: [Webpage](https://pasqualedem.github.io/AffinityExplainer/), [arXiv](https://arxiv.org/abs/2511.18163), [Code](https://github.com/pasqualedem/AffinityExplainer)
-- **[September 2025]** I chaired the workshop ["Advances in Drone Vision"](https://cilabuniba.github.io/adv2025/) at ICIAP 2025.
-- **[August 2025]** We received the ["Outstanding Paper Award"](https://www.ifsa-nafips2025.org/) at IFSA-NAFIPS 2025 for our paper "Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks".
-- **[July 2025]** Our Paper "Label Anything: Multi-Class Few-Shot Semantic Segmentation with Visual Prompts" has been accepted to ECAI 2025.
-- **[May 2025]** We are organizing the workshop ["International Workshop on Advances in Drone Vision"](https://cilabuniba.github.io/adv2025/) at ICIAP 2025.
-- **[September 2024]** I started my visit at the Jheronimus Academy of Data Science (JADS) in 's-Hertogenbosch, Netherlands.
-- **[August 2024]** Our Paper "RoWeeder: Unsupervised Weed Mapping through Crop-Row Detection" has been accepted to CVPPA at ECCV 2024.
-- **[October 2023]** Our Paper "Weed mapping in multispectral drone imagery using lightweight vision transformers" has been accepted to Neurocomputing.
-- **[September 2023]** I received the [Best Distinction Paper Award](https://fedcsis.org/resources/reports/FedCSIS_2023_raport_en.pdf) at FEDCSIS 2023.
-- **[July 2023]** I participated to DeepLearn Summer School 2023 in Gran Canaria, Spain.
-- **[April 2023]** I participated as student volunteer to DeepLearn Spring 2023 in Bari, Italy.
+<div class="news-list">
+  <div class="news-item">
+    <span class="news-date">February 2026</span>
+    <span>I defended my PhD thesis "Sustainable Computer Vision Techniques in Sustainable Domains", completing my PhD in Computer Science and Mathematics.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">December 2025</span>
+    <span>New preprint on Few-Shot Segmentation: "DistillFSS: Synthesizing Few-Shot Knowledge into a Lightweight Segmentation Model" is now available: <a href="https://pasqualedem.github.io/DistillFSS/">Webpage</a>, <a href="https://arxiv.org/abs/2512.05613">arXiv</a>, <a href="https://github.com/pasqualedem/DistillFSS">Code</a></span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">November 2025</span>
+    <span>New preprint on Interpretable Few-Shot Segmentation: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design" is now available: <a href="https://pasqualedem.github.io/AffinityExplainer/">Webpage</a>, <a href="https://arxiv.org/abs/2511.18163">arXiv</a>, <a href="https://github.com/pasqualedem/AffinityExplainer">Code</a></span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">September 2025</span>
+    <span>I chaired the workshop <a href="https://cilabuniba.github.io/adv2025/">"Advances in Drone Vision"</a> at ICIAP 2025.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">August 2025</span>
+    <span>We received the <a href="https://www.ifsa-nafips2025.org/">"Outstanding Paper Award"</a> at IFSA-NAFIPS 2025 for our paper "Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks".</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">July 2025</span>
+    <span>Our Paper "Label Anything: Multi-Class Few-Shot Semantic Segmentation with Visual Prompts" has been accepted to ECAI 2025.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">May 2025</span>
+    <span>We are organizing the workshop <a href="https://cilabuniba.github.io/adv2025/">"International Workshop on Advances in Drone Vision"</a> at ICIAP 2025.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">September 2024</span>
+    <span>I started my visit at the Jheronimus Academy of Data Science (JADS) in 's-Hertogenbosch, Netherlands.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">August 2024</span>
+    <span>Our Paper "RoWeeder: Unsupervised Weed Mapping through Crop-Row Detection" has been accepted to CVPPA at ECCV 2024.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">October 2023</span>
+    <span>Our Paper "Weed mapping in multispectral drone imagery using lightweight vision transformers" has been accepted to Neurocomputing.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">September 2023</span>
+    <span>I received the <a href="https://fedcsis.org/resources/reports/FedCSIS_2023_raport_en.pdf">Best Distinction Paper Award</a> at FEDCSIS 2023.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">July 2023</span>
+    <span>I participated to DeepLearn Summer School 2023 in Gran Canaria, Spain.</span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">April 2023</span>
+    <span>I participated as student volunteer to DeepLearn Spring 2023 in Bari, Italy.</span>
+  </div>
+</div>
