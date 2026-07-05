@@ -1,5 +1,16 @@
 main:
 
+  - title: "Take a Peek: Efficient Encoder Adaptation for Few-Shot Semantic Segmentation via LoRA"
+    authors: <strong>Pasquale De Marinis*</strong>, Gennaro Vessio, Giovanna Castellano
+    conference_short: PRL
+    conference: Pattern Recognition Letters, 2026.
+    pdf: https://arxiv.org/pdf/2512.10521
+    code: https://github.com/pasqualedem/TakeAPeek
+    page: https://pasqualedem.github.io/TakeAPeek/
+    image: ./assets/img/tap.png
+    abstract: >
+      Few-shot semantic segmentation (FSS) aims to segment novel classes in query images using only a small annotated support set. We present TaP, which enhances encoder adaptability for both FSS and cross-domain FSS by inducing a lightweight feature-space shift conditioned on the support set. Leveraging Low-Rank Adaptation, TaP enables efficient encoder fine-tuning with minimal computational cost while achieving strong segmentation performance.
+
   - title: "Label Anything: Multi-Class Few-Shot Semantic Segmentation with Visual Prompts"
     authors: <strong>Pasquale De Marinis*</strong>, Nicola Fanelli, Raffaele Scaringi, Emanuele Colonna, Giuseppe Fiameni, Gennaro Vessio, Giovanna Castellano
     conference: European Conference on Artificial Intelligence <strong>(ECAI)</strong>, 2025.
@@ -12,18 +23,6 @@ main:
     image: ./assets/img/la.png
     abstract: >
       We introduce Label Anything, a transformer-based framework for multi-prompt, multi-way few-shot semantic segmentation. Our model unifies diverse visual prompts—points, boxes, and masks—into a single, flexible architecture that generalizes across tasks while reducing annotation effort. Evaluated on the COCO-20i benchmark, it achieves state-of-the-art performance and demonstrates strong multi-class segmentation capabilities.
-
-  - title: "RoWeeder: Unsupervised Weed Mapping through Crop-Row Detection"
-    authors: <strong>Pasquale De Marinis*</strong>, Gennaro Vessio, Giovanna Castellano 
-    conference_short: ECCVW2024
-    conference: European Conference on Computer Vision Workshops <strong>(ECCVW)</strong>, 2024.
-    pdf: https://arxiv.org/pdf/2410.04983
-    code: https://github.com/pasqualedem/roweeder
-    page: https://link.springer.com/chapter/10.1007/978-3-031-91835-3_9
-    # bibtex: https://bib.yliu.me/MICCAI23.txt 
-    image: ./assets/img/roweeder.svg
-    abstract: >
-      We present RoWeeder, an unsupervised framework for weed mapping that integrates crop-row detection with a noise-resilient deep learning model. By generating pseudo-ground truth from crop-row geometry, our lightweight network learns to distinguish crops from weeds under noisy conditions. Evaluated on the WeedMap dataset, RoWeeder surpasses existing baselines and enables real-time, drone-based weed monitoring for precision agriculture.
 
   - title: "Weed mapping in multispectral drone imagery using lightweight vision transformers"
     authors: Giovanna Castellano, <strong>Pasquale De Marinis*</strong>, Gennaro Vessio

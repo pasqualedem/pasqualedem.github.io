@@ -1,6 +1,14 @@
 ## News
 <div class="news-list">
   <div class="news-item">
+    <span class="news-date">July 2026</span>
+    <span>Our paper "Take a Peek: Efficient Encoder Adaptation for Few-Shot Semantic Segmentation via LoRA" has been accepted to Pattern Recognition Letters: <a href="https://pasqualedem.github.io/TakeAPeek/">Webpage</a>, <a href="https://arxiv.org/abs/2512.10521">arXiv</a>, <a href="https://github.com/pasqualedem/TakeAPeek">Code</a></span>
+  </div>
+  <div class="news-item">
+    <span class="news-date">May 2026</span>
+    <span>I spent a one-month research visit at <a href="https://citius.gal/">CiTIUS - Centro Singular de Investigación en Tecnoloxías Intelixentes</a>, University of Santiago de Compostela, Spain, collaborating with <a href="https://citius.gal/team/jose-maria-alonso-moral/">José María Alonso Moral</a> on the explainability of Vision-Language Models.</span>
+  </div>
+  <div class="news-item">
     <span class="news-date">February 2026</span>
     <span>I defended my PhD thesis "Sustainable Computer Vision Techniques in Sustainable Domains", completing my PhD in Computer Science and Mathematics.</span>
   </div>
