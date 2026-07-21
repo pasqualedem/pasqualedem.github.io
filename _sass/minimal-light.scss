@@ -643,6 +643,35 @@ footer {
   }
 }
 
+@media print, screen and (max-width: 480px) {
+  .news-item {
+    grid-template-columns: 72px 1fr;
+    gap: 8px;
+  }
+  .news-date {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+  }
+}
+
+@media print, screen and (max-width: 360px) {
+  .news-item {
+    display: block;
+  }
+  .news-date {
+    display: inline-block;
+    white-space: nowrap;
+    margin-bottom: 6px;
+  }
+  .news-date + span {
+    display: block;
+  }
+}
+
 .biblink {
   text-decoration:none;
   display: inline;
