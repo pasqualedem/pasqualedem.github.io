@@ -557,6 +557,99 @@ footer {
   white-space: nowrap;
 }
 
+/* --- Resource chips inside a news entry (Webpage / arXiv / Code) ---
+   Marked visually distinct from the inline prose links around them. */
+.news-links {
+  display: inline;          /* flows with the sentence, wraps with the text */
+}
+
+.news-links .chip {
+  --chip-color: #043361;
+
+  display: inline-flex;
+  align-items: center;
+  vertical-align: baseline;
+  gap: 0.3em;
+  margin-right: 4px;
+  padding: 0 6px;
+  border: 1px solid var(--chip-color);
+  border-radius: 999px;
+  color: var(--chip-color);
+  background: none;
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.news-links .chip:last-child {
+  margin-right: 0;
+}
+
+.news-links .chip:hover {
+  background-color: var(--chip-color);
+  color: #fff;
+}
+
+.news-links .chip i {
+  font-size: 0.85em;
+}
+
+.news-links .chip--web   { --chip-color: #043361; }
+.news-links .chip--arxiv { --chip-color: #b31b1b; }
+.news-links .chip--code  { --chip-color: #1b5e20; }
+
+@media print, screen and (max-width: 480px) {
+  .news-links .chip {
+    padding: 1px 7px;       /* marginally taller for touch */
+  }
+}
+
+/* Items past the visible limit, once the collapse script has run.
+   .news-item sets display:grid, which would otherwise beat [hidden]. */
+.news-item[hidden] {
+  display: none;
+}
+
+/* "Show N more" / "Show less" control under the news timeline */
+.news-toggle {
+  display: block;
+  margin: -18px 0 30px 20px;
+  padding: 6px 14px;
+  background: none;
+  border: 1px solid #043361;
+  border-radius: 999px;
+  color: #043361;
+  font-size: 0.85rem;
+  font-family: inherit;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.news-toggle:hover {
+  background-color: #043361;
+  color: #fff;
+}
+
+.news-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media print, screen and (max-width: 480px) {
+  .news-toggle {
+    margin-left: 0;
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+  }
+}
+
 @media print, screen and (max-width: 480px) {
   .news-item {
     grid-template-columns: 72px 1fr;
@@ -677,3 +770,65 @@ footer {
   .full-bleed { grid-column: auto; grid-row: auto; }
 }
 
+
+/* === Theme toggle ===
+   Light is the default; this button opts into dark mode and persists the
+   choice. Styled to sit in the .social-icons row alongside the profile links. */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.4rem;
+  width: 2.4rem;
+  padding: 0;
+  background-color: transparent;
+  border: 0;
+  border-radius: 100%;
+  color: #043361;
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.theme-toggle:hover {
+  background-color: white;
+  color: black;
+  transform: scale(1.2);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Only one of the two glyphs is shown at a time */
+.theme-toggle .theme-toggle__moon { display: inline-block; }
+.theme-toggle .theme-toggle__sun  { display: none; }
+
+[data-theme="dark"] .theme-toggle .theme-toggle__moon { display: none; }
+[data-theme="dark"] .theme-toggle .theme-toggle__sun  { display: inline-block; }
+
+/* Touch targets: keep the button comfortably tappable on phones/tablets */
+@media print, screen and (max-width: 960px) {
+  .theme-toggle {
+    height: 2.75rem;
+    width: 2.75rem;
+    font-size: 1.15rem;
+  }
+}
+
+@media print, screen and (max-width: 480px) {
+  .theme-toggle {
+    height: 2.9rem;
+    width: 2.9rem;
+  }
+  /* Hover scaling is meaningless on touch and can clip in a tight row */
+  .theme-toggle:hover { transform: none; }
+}
+
+/* The toggle is useless without JS — hide it until the script enables it */
+.theme-toggle[hidden] { display: none; }

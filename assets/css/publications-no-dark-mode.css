@@ -59,23 +59,31 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 /* === Base compact button (neutral, variable-driven) === */
 .publications ol.bibliography li .links .btn {
   --btn-color: var(--global-theme-color, #002D72);
-  --btn-bg: #fff;
+  --btn-bg: transparent;
   --btn-border: var(--btn-color);
 
-  display: inline-block;
-  font-size: 0.8rem;
+  /* Same chip treatment as the news links, one size up. */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  font-size: 0.85rem;
   font-weight: 500;
-  padding: 2px 8px;
-  margin: 2px 4px 2px 0;
-  border-radius: 4px;
-  line-height: 1.2;
+  padding: 2px 11px;
+  margin: 2px 5px 2px 0;
+  border-radius: 999px;
+  line-height: 1.6;
   text-decoration: none;
+  white-space: nowrap;
 
   color: var(--btn-color);
   background: var(--btn-bg);
   border: 1px solid var(--btn-border);
 
   transition: background-color .2s, color .2s, border-color .2s, box-shadow .2s;
+}
+
+.publications ol.bibliography li .links .btn i {
+  font-size: 0.85em;
 }
 
 /* Hover uses the same variable */
@@ -152,6 +160,11 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 /* === Mobile publications: card-style entries === */
 @media print, screen and (max-width: 600px) {
+  .publications ol.bibliography li .links .btn {
+    font-size: 0.8rem;
+    padding: 3px 11px;      /* marginally taller for touch */
+  }
+
   .publications ol.bibliography {
     gap: 0;
   }
@@ -206,3 +219,36 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 
 
+
+/* --- "More on Google Scholar" link closing the featured publications --- */
+.pub-more {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.pub-more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 6px 14px;
+  border: 1px solid var(--global-theme-color, #002D72);
+  border-radius: 999px;
+  color: var(--global-theme-color, #002D72);
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.pub-more a:hover {
+  background-color: var(--global-theme-color, #002D72);
+  color: #fff;
+}
+
+@media print, screen and (max-width: 600px) {
+  .pub-more {
+    font-size: 0.9rem;
+  }
+  .pub-more a {
+    padding: 8px 16px;
+  }
+}

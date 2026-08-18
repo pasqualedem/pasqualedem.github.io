@@ -1,19 +1,20 @@
 # Basic Information 
 title: Pasquale De Marinis
-position: Ph.D. Student
+position: Postdoctoral Researcher
 affiliation: University of Bari Aldo Moro
+affiliation_link: https://www.uniba.it/
 email: pasquale.demarinis@uniba.it
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: computer vision deep learning drone uav image processing
-description: Pasquale De Marinis is a Ph.D. student at the University of Bari Aldo Moro. His research interests include computer vision, deep learning, and image processing for drones.
+description: Pasquale De Marinis is a postdoctoral researcher at the University of Bari Aldo Moro. His research interests include computer vision, deep learning, and image processing for drones.
 canonical: https://pasqualedem.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/citations?hl=it&authuser=2&user=F7tOSFUAAAAJ
-cv_link: https://drive.google.com/file/d/1bL-6Ig5QtOLQ8Jl6wFjCPSo3GV0XM5kJ/view?usp=sharing
+google_scholar: https://scholar.google.com/citations?user=F7tOSFUAAAAJ
+cv_link: /assets/files/curriculum_vitae.pdf
 github_link: https://github.com/pasqualedem
 linkedin: https://www.linkedin.com/in/pasqualedemarinis
 # twitter: https://twitter.com/
@@ -28,9 +29,11 @@ favicon_dark: ./assets/img/favicon-dark.png
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
 
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: false
+# Dark Mode
+# The site is always light by default. Set this to true to offer visitors a
+# manual light/dark switch in the header (their choice is remembered in the
+# browser); set it to false to ship a light-only site with no toggle.
+dark_mode_toggle: true
 
 # Font
 # You can use this option to choose between Serif or Sans Serif fonts.
@@ -54,4 +57,3 @@ exclude:
   - README_de.md
   - LICENSE
   - minimal-light.gemspec
-  - html_source_file/

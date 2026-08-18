@@ -1,8 +1,8 @@
 ## News
-<div class="news-list">
+<div class="news-list" data-news-limit="6">
   <div class="news-item">
     <span class="news-date">July 2026</span>
-    <span>Our paper "Take a Peek: Efficient Encoder Adaptation for Few-Shot Semantic Segmentation via LoRA" has been accepted to Pattern Recognition Letters: <a href="https://pasqualedem.github.io/TakeAPeek/">Webpage</a>, <a href="https://arxiv.org/abs/2512.10521">arXiv</a>, <a href="https://github.com/pasqualedem/TakeAPeek">Code</a></span>
+    <span>Our paper "Take a Peek: Efficient Encoder Adaptation for Few-Shot Semantic Segmentation via LoRA" has been accepted to Pattern Recognition Letters: <span class="news-links"><a class="chip chip--web" href="https://pasqualedem.github.io/TakeAPeek/"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a><a class="chip chip--arxiv" href="https://arxiv.org/abs/2512.10521"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a><a class="chip chip--code" href="https://github.com/pasqualedem/TakeAPeek"><i class="fab fa-github" aria-hidden="true"></i>Code</a></span></span>
   </div>
   <div class="news-item">
     <span class="news-date">May 2026</span>
@@ -14,11 +14,11 @@
   </div>
   <div class="news-item">
     <span class="news-date">December 2025</span>
-    <span>New preprint on Few-Shot Segmentation: "DistillFSS: Synthesizing Few-Shot Knowledge into a Lightweight Segmentation Model" is now available: <a href="https://pasqualedem.github.io/DistillFSS/">Webpage</a>, <a href="https://arxiv.org/abs/2512.05613">arXiv</a>, <a href="https://github.com/pasqualedem/DistillFSS">Code</a></span>
+    <span>New preprint on Few-Shot Segmentation: "DistillFSS: Synthesizing Few-Shot Knowledge into a Lightweight Segmentation Model" is now available: <span class="news-links"><a class="chip chip--web" href="https://pasqualedem.github.io/DistillFSS/"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a><a class="chip chip--arxiv" href="https://arxiv.org/abs/2512.05613"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a><a class="chip chip--code" href="https://github.com/pasqualedem/DistillFSS"><i class="fab fa-github" aria-hidden="true"></i>Code</a></span></span>
   </div>
   <div class="news-item">
     <span class="news-date">November 2025</span>
-    <span>New preprint on Interpretable Few-Shot Segmentation: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design" is now available: <a href="https://pasqualedem.github.io/AffinityExplainer/">Webpage</a>, <a href="https://arxiv.org/abs/2511.18163">arXiv</a>, <a href="https://github.com/pasqualedem/AffinityExplainer">Code</a></span>
+    <span>New preprint on Interpretable Few-Shot Segmentation: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design" is now available: <span class="news-links"><a class="chip chip--web" href="https://pasqualedem.github.io/AffinityExplainer/"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a><a class="chip chip--arxiv" href="https://arxiv.org/abs/2511.18163"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a><a class="chip chip--code" href="https://github.com/pasqualedem/AffinityExplainer"><i class="fab fa-github" aria-hidden="true"></i>Code</a></span></span>
   </div>
   <div class="news-item">
     <span class="news-date">September 2025</span>

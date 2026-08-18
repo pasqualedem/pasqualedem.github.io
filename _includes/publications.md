@@ -22,19 +22,19 @@
       </div>
     <div class="links">
       {% if link.pdf %}
-      <a href="{{ link.pdf }}" class="btn btn--pdf" target="_blank">PDF</a>
+      <a href="{{ link.pdf }}" class="btn btn--pdf" target="_blank"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>
       {% endif %}
 
       {% if link.code %}
-      <a href="{{ link.code }}" class="btn btn--code" target="_blank">Code</a>
+      <a href="{{ link.code }}" class="btn btn--code" target="_blank"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
       {% endif %}
 
       {% if link.page %}
-      <a href="{{ link.page }}" class="btn btn--project" target="_blank">Project Page</a>
+      <a href="{{ link.page }}" class="btn btn--project" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a>
       {% endif %}
 
       {% if link.bibtex %}
-      <a href="{{ link.bibtex }}" class="btn btn--bibtex" target="_blank">BibTeX</a>
+      <a href="{{ link.bibtex }}" class="btn btn--bibtex" target="_blank"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a>
       {% endif %}
 
       {% if link.notes %} 
@@ -59,3 +59,12 @@
 
 </ol>
 </div>
+
+{% if site.google_scholar %}
+<p class="pub-more">
+  <a href="{{ site.google_scholar }}">
+    <i class="ai ai-google-scholar" aria-hidden="true"></i>
+    More on Google Scholar
+  </a>
+</p>
+{% endif %}
