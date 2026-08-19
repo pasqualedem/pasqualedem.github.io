@@ -58,7 +58,40 @@
   }
 }
 
-/* "More on Google Scholar" link */
-[data-theme="dark"] .pub-more a:hover {
+/* "More publications" carousel */
+[data-theme="dark"] .pub-card {
+  background: #262733;
+  border-color: #3a3b47;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] .pub-card-badge {
   color: #20212b;
+}
+
+[data-theme="dark"] .pub-card-authors,
+[data-theme="dark"] .pub-card-venue {
+  color: #9a9ba3;
+}
+
+[data-theme="dark"] .pub-card-notes {
+  color: #ff8d7e;
+}
+
+[data-theme="dark"] .pub-carousel-nav {
+  background: #262733;
+}
+
+[data-theme="dark"] .pub-carousel-nav:hover {
+  background: var(--global-theme-color);
+  color: #20212b;
+}
+
+/* Card teaser: keep the white ground, soften the divider */
+[data-theme="dark"] .pub-card-img {
+  border-bottom-color: #3a3b47;
+}
+
+[data-theme="dark"] .pub-card-blurb {
+  color: #c9cad2;
 }

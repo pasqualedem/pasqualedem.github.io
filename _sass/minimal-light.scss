@@ -82,11 +82,17 @@
     color: #20212b;
   }
 
-  .news-links .chip--web   { --chip-color: rgb(62, 183, 240); }
-  .news-links .chip--arxiv { --chip-color: #ff7a8a; }
-  .news-links .chip--code  { --chip-color: #7ec98a; }
+  /* The dark 'a' rule above outranks bare .chip (single class); restate the
+     chip text colour at higher specificity so variants keep their colour. */
+  a.chip { color: var(--chip-color); }
 
-  .news-links .chip:hover {
+  .chip--web   { --chip-color: rgb(62, 183, 240); }
+  .chip--arxiv { --chip-color: #ff7a8a; }
+  .chip--code  { --chip-color: #7ec98a; }
+  .chip--pdf   { --chip-color: #ff7a8a; }
+  .chip--doi   { --chip-color: #b8bac2; }
+
+  .chip:hover {
     color: #20212b;
   }
 

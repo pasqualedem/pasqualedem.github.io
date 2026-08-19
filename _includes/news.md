@@ -9,6 +9,10 @@
     <span>I spent a one-month research visit at <a href="https://citius.gal/">CiTIUS - Centro Singular de Investigación en Tecnoloxías Intelixentes</a>, University of Santiago de Compostela, Spain, collaborating with <a href="https://citius.gal/team/jose-maria-alonso-moral/">José María Alonso Moral</a> on the explainability of Vision-Language Models.</span>
   </div>
   <div class="news-item">
+    <span class="news-date">March 2026</span>
+    <span>Our paper "WeedDiffusion: A Dual-Branch Synthetic Augmentation Framework for Weed Mapping" has been accepted to ICPR 2026: <span class="news-links"><a class="chip chip--web" href="https://pasqualedem.github.io/WeedDiffusion/"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a><a class="chip chip--doi" href="https://doi.org/10.1007/978-3-032-31583-0_36"><i class="ai ai-doi" aria-hidden="true"></i>DOI</a><a class="chip chip--code" href="https://github.com/pasqualedem/WeedDiffusion"><i class="fab fa-github" aria-hidden="true"></i>Code</a></span></span>
+  </div>
+  <div class="news-item">
     <span class="news-date">February 2026</span>
     <span>I defended my PhD thesis "Sustainable Computer Vision Techniques in Sustainable Domains", completing my PhD in Computer Science and Mathematics.</span>
   </div>

@@ -14,7 +14,7 @@ main:
   - title: "Label Anything: Multi-Class Few-Shot Semantic Segmentation with Visual Prompts"
     authors: <strong>Pasquale De Marinis*</strong>, Nicola Fanelli, Raffaele Scaringi, Emanuele Colonna, Giuseppe Fiameni, Gennaro Vessio, Giovanna Castellano
     conference: European Conference on Artificial Intelligence <strong>(ECAI)</strong>, 2025.
-    conference_short: ECAI2025
+    conference_short: ECAI 2025
     pdf: https://arxiv.org/pdf/2407.02075
     code: https://github.com/pasqualedem/LabelAnything
     page: https://pasqualedem.github.io/LabelAnything
@@ -39,7 +39,7 @@ main:
 
   - title: 'Applying Knowledge Distillation to Improve Weed Mapping With Drones'
     authors: Giovanna Castellano, <strong>Pasquale De Marinis*</strong>, Gennaro Vessio
-    conference_short: FEDCSIS
+    conference_short: FedCSIS 2023
     conference: 18th Conference on Computer Science and Intelligence Systems
     pdf: https://annals-csis.org/proceedings/2023/pliks/960.pdf
     code: https://github.com/pasqualedem/KD-for-WeedMapping
@@ -51,3 +51,90 @@ main:
     abstract: >
       Our approach employs state-of-the-art knowledge distillation to transfer performance from a large teacher network to a compact student model, achieving high accuracy on the WeedMap dataset with a fraction of the computation. The method enables efficient, drone-deployable weed detection for sustainable precision agriculture.
     notes: Best Distinction Paper Award
+
+# Publications shown in the "More publications" carousel.
+# Fields: title, authors, venue, badge (chip on the card), notes (e.g. award),
+# and links: page / arxiv / code / pdf / doi (all optional).
+more:
+
+  - title: "WeedDiffusion: A Dual-Branch Synthetic Augmentation Framework for Weed Mapping"
+    blurb: "Diffusion-generated synthetic imagery, crop inpainting plus weed cut-and-paste, boosts weed mapping with minimal real data."
+    authors: <strong>P. De Marinis</strong>, A. Iammarino, G. Vessio, G. Castellano
+    venue: International Conference on Pattern Recognition (ICPR), 2026.
+    badge: ICPR 2026
+    image: ./assets/img/weeddiffusion.png
+    page: https://pasqualedem.github.io/WeedDiffusion/
+    doi: https://doi.org/10.1007/978-3-032-31583-0_36
+    code: https://github.com/pasqualedem/WeedDiffusion
+
+  - title: "DistillFSS: Synthesizing Few-Shot Knowledge into a Lightweight Segmentation Model"
+    blurb: "Distills support-set knowledge into a lightweight model, enabling fast few-shot segmentation on constrained hardware."
+    authors: <strong>P. De Marinis</strong>, P. M. Blok, U. Kaymak, R. Brussee, G. Vessio, G. Castellano
+    venue: arXiv preprint, 2025.
+    badge: preprint
+    page: https://pasqualedem.github.io/DistillFSS/
+    image: ./assets/img/distillfss.png
+    arxiv: https://arxiv.org/abs/2512.05613
+    code: https://github.com/pasqualedem/DistillFSS
+
+  - title: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design"
+    blurb: "Matching-based few-shot segmenters come with faithful explanations for free, straight from their support–query affinities."
+    authors: <strong>P. De Marinis</strong>, U. Kaymak, R. Brussee, G. Vessio, G. Castellano
+    venue: arXiv preprint, 2025.
+    badge: preprint
+    page: https://pasqualedem.github.io/AffinityExplainer/
+    image: ./assets/img/affinityexplainer.png
+    arxiv: https://arxiv.org/abs/2511.18163
+    code: https://github.com/pasqualedem/AffinityExplainer
+
+  - title: "UKANWeed: An Application of Kolmogorov-Arnold Networks to Weed Mapping"
+    blurb: "A Kolmogorov–Arnold segmentation network that outperforms UNet on weed mapping with far fewer parameters."
+    authors: <strong>P. De Marinis</strong>, E. Tavoletti, G. Vessio, G. Castellano
+    venue: Image Analysis and Processing, ICIAP 2025 Workshops, 2026.
+    badge: ICIAP-W 2025
+    image: ./assets/img/ukanweed.png
+    doi: https://doi.org/10.1007/978-3-032-11317-7_10
+    code: https://github.com/pasqualedem/UKANWeed
+
+  - title: "A Weakly-Supervised Learning Approach for RGB Crop Detection Using UAV Imagery"
+    blurb: "SAM- and DBSCAN-generated pseudo-labels train a crop detector with no manual annotation across four crop types."
+    authors: <strong>P. De Marinis</strong>, F. Canistro, G. Vessio, G. Castellano
+    venue: Image Analysis and Processing, ICIAP 2025 Workshops, 2026.
+    badge: ICIAP-W 2025
+    image: ./assets/img/weaklycrop.png
+    doi: https://doi.org/10.1007/978-3-032-11317-7_11
+
+  - title: "Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks"
+    blurb: "Fuzzy graph neural networks localize leaks in water networks while providing rule-based explanations."
+    authors: Q. Khaled, <strong>P. De Marinis</strong>, M. Louati, D. Ferras, L. Genga, U. Kaymak
+    venue: IFSA-NAFIPS 2025.
+    badge: IFSA-NAFIPS 2025
+    image: ./assets/img/fuzzygnn.png
+    notes: Outstanding Paper Award
+    code: https://github.com/pasqualedem/GNNLeakDetection
+
+  - title: "RoWeeder: Unsupervised Weed Mapping Through Crop-Row Detection"
+    blurb: "Crop-row geometry provides free supervision, training a weed detector without any manual labels."
+    authors: <strong>P. De Marinis</strong>, G. Vessio, G. Castellano
+    venue: Computer Vision, ECCV 2024 Workshops, 2025.
+    badge: ECCV-W 2024
+    image: ./assets/img/roweeder.png
+    doi: https://doi.org/10.1007/978-3-031-91835-3_9
+    arxiv: https://arxiv.org/abs/2410.04983
+    code: https://github.com/pasqualedem/RoWeeder
+
+  - title: "Calibrated Weed Mapping"
+    blurb: "Post-hoc calibration makes weed-map confidence scores reliable enough to drive spraying decisions."
+    authors: <strong>P. De Marinis</strong>, G. Detomaso, G. Vessio, G. Castellano
+    venue: CEUR Workshop Proceedings, vol. 4165, 2025.
+    badge: ECAI-W 2025
+    image: ./assets/img/calibratedweedmapping.png
+    pdf: https://ceur-ws.org/Vol-4165/paper1.pdf
+    code: https://github.com/pasqualedem/CalibratedWeedMapping
+
+  - title: "Advancing Post-Earthquake Damage Detection: Ground Validation and Deep Learning Approach from the 2023 Mw 6.8 Morocco Earthquake"
+    blurb: "Deep learning plus field ground-truth for building-damage detection after the 2023 Morocco earthquake."
+    authors: R. Vitale, P. Milillo, S. Loos, G. Giardina, V. Novelli, F. Freddi, G. Castellano, G. Vessio, <strong>P. De Marinis</strong>, et al.
+    venue: AGU25, 2025.
+    badge: AGU 2025
+    image: ./assets/img/aguearthquake.jpg

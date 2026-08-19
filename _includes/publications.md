@@ -60,11 +60,47 @@
 </ol>
 </div>
 
-{% if site.google_scholar %}
-<p class="pub-more">
-  <a href="{{ site.google_scholar }}">
-    <i class="ai ai-google-scholar" aria-hidden="true"></i>
-    More on Google Scholar
-  </a>
-</p>
+{% if site.data.publications.more %}
+<div class="pub-extra">
+  <h3 class="pub-extra-heading">More publications</h3>
+  <div class="pub-carousel-wrap">
+    <button type="button" class="pub-carousel-nav pub-carousel-nav--prev" aria-label="Scroll publications left" hidden>&#8249;</button>
+    <ul class="pub-carousel" aria-label="More publications">
+      {% for pub in site.data.publications.more %}
+      <li class="pub-card">
+        {% if pub.image %}
+        <img class="pub-card-img" src="{{ pub.image }}" alt="" loading="lazy">
+        {% endif %}
+        {% if pub.badge %}
+        <span class="pub-card-badge">{{ pub.badge }}</span>
+        {% endif %}
+        <div class="pub-card-title">
+          {% assign pub_link = pub.page | default: pub.doi | default: pub.arxiv | default: pub.pdf %}
+          {% if pub_link %}
+          <a href="{{ pub_link }}" target="_blank">{{ pub.title }}</a>
+          {% else %}
+          {{ pub.title }}
+          {% endif %}
+        </div>
+        <div class="pub-card-authors">{{ pub.authors }}</div>
+        <div class="pub-card-venue"><em>{{ pub.venue }}</em></div>
+        {% if pub.blurb %}
+        <div class="pub-card-blurb">{{ pub.blurb }}</div>
+        {% endif %}
+        {% if pub.notes %}
+        <div class="pub-card-notes">{{ pub.notes }}</div>
+        {% endif %}
+        <div class="pub-card-links">
+          {% if pub.pdf %}<a class="chip chip--pdf" href="{{ pub.pdf }}" target="_blank"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>{% endif %}
+          {% if pub.arxiv %}<a class="chip chip--arxiv" href="{{ pub.arxiv }}" target="_blank"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>{% endif %}
+          {% if pub.doi %}<a class="chip chip--doi" href="{{ pub.doi }}" target="_blank"><i class="ai ai-doi" aria-hidden="true"></i>DOI</a>{% endif %}
+          {% if pub.code %}<a class="chip chip--code" href="{{ pub.code }}" target="_blank"><i class="fab fa-github" aria-hidden="true"></i>Code</a>{% endif %}
+          {% if pub.page %}<a class="chip chip--web" href="{{ pub.page }}" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    <button type="button" class="pub-carousel-nav pub-carousel-nav--next" aria-label="Scroll publications right" hidden>&#8250;</button>
+  </div>
+</div>
 {% endif %}

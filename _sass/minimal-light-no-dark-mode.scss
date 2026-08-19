@@ -563,7 +563,7 @@ footer {
   display: inline;          /* flows with the sentence, wraps with the text */
 }
 
-.news-links .chip {
+.chip {
   --chip-color: #043361;
 
   display: inline-flex;
@@ -588,21 +588,23 @@ footer {
   margin-right: 0;
 }
 
-.news-links .chip:hover {
+.chip:hover {
   background-color: var(--chip-color);
   color: #fff;
 }
 
-.news-links .chip i {
+.chip i {
   font-size: 0.85em;
 }
 
-.news-links .chip--web   { --chip-color: #043361; }
-.news-links .chip--arxiv { --chip-color: #b31b1b; }
-.news-links .chip--code  { --chip-color: #1b5e20; }
+.chip--web   { --chip-color: #043361; }
+.chip--arxiv { --chip-color: #b31b1b; }
+.chip--code  { --chip-color: #1b5e20; }
+.chip--pdf   { --chip-color: #b00020; }
+.chip--doi   { --chip-color: #424242; }
 
 @media print, screen and (max-width: 480px) {
-  .news-links .chip {
+  .chip {
     padding: 1px 7px;       /* marginally taller for touch */
   }
 }

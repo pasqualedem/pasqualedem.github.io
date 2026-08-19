@@ -220,35 +220,168 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 
 
-/* --- "More on Google Scholar" link closing the featured publications --- */
-.pub-more {
-  margin: 4px 0 0;
-  text-align: center;
-  font-size: 0.95rem;
+/* === "More publications" expander + carousel === */
+
+/* The <details> works without JavaScript: summary toggles, the carousel is a
+   native horizontal scroller with snap points. The prev/next buttons are a
+   JS-only enhancement (unhidden by pubs-carousel.js). */
+.pub-extra {
+  margin: 10px 0 0;
 }
 
-.pub-more a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45em;
-  padding: 6px 14px;
-  border: 1px solid var(--global-theme-color, #002D72);
-  border-radius: 999px;
+/* Subheader: clearly subordinate to the "Featured publications" h2 */
+.pub-extra-heading {
+  margin: 0 0 2px;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.pub-carousel-wrap {
+  position: relative;
+  margin-top: 10px;
+}
+
+.pub-carousel {
+  display: flex;
+  gap: 14px;
+  margin: 0;
+  padding: 8px 4px 14px;            /* bottom room for the scrollbar */
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.pub-card {
+  flex: 0 0 230px;
+  min-height: 240px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  text-align: left;
+  background: var(--global-bg-color, #fff);
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.pub-card-badge {
+  align-self: flex-start;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background-color: var(--global-theme-color, #002D72);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.pub-card-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.pub-card-title a {
   color: var(--global-theme-color, #002D72);
   text-decoration: none;
-  transition: background-color .2s ease, color .2s ease;
 }
 
-.pub-more a:hover {
-  background-color: var(--global-theme-color, #002D72);
+.pub-card-title a:hover {
+  text-decoration: underline;
+}
+
+.pub-card-authors,
+.pub-card-venue {
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--global-text-color-light, #828282);
+}
+
+.pub-card-notes {
+  font-size: 0.74rem;
+  font-style: italic;
+  font-weight: 600;
+  color: #e74d3c;
+}
+
+.pub-card-links {
+  margin-top: auto;                 /* chips sit at the card bottom */
+  padding-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+/* Prev/next buttons (revealed by JS, desktop only) */
+.pub-carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--global-theme-color, #002D72);
+  border-radius: 50%;
+  background: var(--global-bg-color, #fff);
+  color: var(--global-theme-color, #002D72);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, opacity .2s ease;
+}
+
+.pub-carousel-nav:hover {
+  background: var(--global-theme-color, #002D72);
   color: #fff;
 }
 
+.pub-carousel-nav[disabled] {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pub-carousel-nav--prev { left: -12px; }
+.pub-carousel-nav--next { right: -12px; }
+
+/* Touch layouts: swipe instead of buttons, near-full-width cards */
 @media print, screen and (max-width: 600px) {
-  .pub-more {
-    font-size: 0.9rem;
+  .pub-carousel-nav { display: none !important; }
+
+  .pub-card {
+    flex-basis: 66vw;
   }
-  .pub-more a {
-    padding: 8px 16px;
-  }
+}
+
+/* Teaser banner at the top of a carousel card. Bleeds to the card edges
+   (negative margins counter the card padding). Kept on a white ground in both
+   themes so the paper figures stay legible. */
+.pub-card-img {
+  box-sizing: border-box;
+  width: calc(100% + 32px);
+  max-width: none;
+  margin: -14px -16px 4px;
+  height: 108px;
+  padding: 8px 10px;
+  object-fit: contain;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  border-radius: 9px 9px 0 0;
+}
+
+/* One-line takeaway on a carousel card. Clamped so long blurbs cannot
+   stretch the card. */
+.pub-card-blurb {
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--global-text-color, #000);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
