@@ -1,5 +1,20 @@
 main:
 
+  - title: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design"
+    authors: <strong>Pasquale De Marinis*</strong>, Uzay Kaymak, Rogier Brussee, Gennaro Vessio, Giovanna Castellano
+    conference: Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
+    conference_short: NeurIPS 2026
+    code: https://github.com/pasqualedem/AffinityExplainer
+    page: https://pasqualedem.github.io/AffinityExplainer/
+    image: ./assets/img/affinityexplainer.png
+    others: <span class="btn btn--soon"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv coming soon</span>
+    abstract: >
+      We introduce Affinity Explainer, the first dedicated interpretability method for matching-based few-shot
+      semantic segmentation. By reading the matching scores these models already compute between support and query
+      features, it produces attribution maps showing which support-image pixels drive each query prediction,
+      revealing that such models are interpretable by design. On FSS benchmarks it clearly outperforms adapted
+      attribution baselines and offers practical guidance for support set selection.
+
   - title: "Take a Peek: Efficient Encoder Adaptation for Few-Shot Semantic Segmentation via LoRA"
     authors: <strong>Pasquale De Marinis*</strong>, Gennaro Vessio, Giovanna Castellano
     conference_short: PRL
@@ -37,21 +52,6 @@ main:
     abstract: >
       We introduce a lightweight Vision Transformer for drone-based multispectral weed mapping in precision agriculture. The model transfers knowledge from RGB pretraining to multispectral data, achieving state-of-the-art results on the WeedMap dataset and enabling efficient, non-invasive weed detection for targeted herbicide management.
 
-  - title: 'Applying Knowledge Distillation to Improve Weed Mapping With Drones'
-    authors: Giovanna Castellano, <strong>Pasquale De Marinis*</strong>, Gennaro Vessio
-    conference_short: FedCSIS 2023
-    conference: 18th Conference on Computer Science and Intelligence Systems
-    pdf: https://annals-csis.org/proceedings/2023/pliks/960.pdf
-    code: https://github.com/pasqualedem/KD-for-WeedMapping
-    page: https://annals-csis.org/proceedings/2023/pliks/960.pdf
-    # page: 
-    # bibtex: 
-    # notes: Publication Date: 2023-09-19
-    image: ./assets/img/kweed.jpg 
-    abstract: >
-      Our approach employs state-of-the-art knowledge distillation to transfer performance from a large teacher network to a compact student model, achieving high accuracy on the WeedMap dataset with a fraction of the computation. The method enables efficient, drone-deployable weed detection for sustainable precision agriculture.
-    notes: Best Distinction Paper Award
-
 # Publications shown in the "More publications" carousel.
 # Fields: title, authors, venue, badge (chip on the card), notes (e.g. award),
 # and links: page / arxiv / code / pdf / doi (all optional).
@@ -76,16 +76,6 @@ more:
     image: ./assets/img/distillfss.png
     arxiv: https://arxiv.org/abs/2512.05613
     code: https://github.com/pasqualedem/DistillFSS
-
-  - title: "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design"
-    blurb: "Matching-based few-shot segmenters come with faithful explanations for free, straight from their support–query affinities."
-    authors: <strong>P. De Marinis</strong>, U. Kaymak, R. Brussee, G. Vessio, G. Castellano
-    venue: arXiv preprint, 2025.
-    badge: preprint
-    page: https://pasqualedem.github.io/AffinityExplainer/
-    image: ./assets/img/affinityexplainer.png
-    arxiv: https://arxiv.org/abs/2511.18163
-    code: https://github.com/pasqualedem/AffinityExplainer
 
   - title: "UKANWeed: An Application of Kolmogorov-Arnold Networks to Weed Mapping"
     blurb: "A Kolmogorov–Arnold segmentation network that outperforms UNet on weed mapping with far fewer parameters."
@@ -131,6 +121,16 @@ more:
     image: ./assets/img/calibratedweedmapping.png
     pdf: https://ceur-ws.org/Vol-4165/paper1.pdf
     code: https://github.com/pasqualedem/CalibratedWeedMapping
+
+  - title: "Applying Knowledge Distillation to Improve Weed Mapping With Drones"
+    blurb: "Knowledge distillation shrinks a weed-mapping transformer to 0.5 GMacs from 42.5 while improving accuracy over the undistilled model."
+    authors: G. Castellano, <strong>P. De Marinis</strong>, G. Vessio
+    venue: 18th Conference on Computer Science and Intelligence Systems, 2023.
+    badge: FedCSIS 2023
+    image: ./assets/img/kweed.jpg
+    notes: Best Paper Distinction Award
+    pdf: https://annals-csis.org/proceedings/2023/pliks/960.pdf
+    code: https://github.com/pasqualedem/KD-for-WeedMapping
 
   - title: "Advancing Post-Earthquake Damage Detection: Ground Validation and Deep Learning Approach from the 2023 Mw 6.8 Morocco Earthquake"
     blurb: "Deep learning plus field ground-truth for building-damage detection after the 2023 Morocco earthquake."

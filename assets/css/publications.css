@@ -95,3 +95,7 @@
 [data-theme="dark"] .pub-card-blurb {
   color: #c9cad2;
 }
+
+[data-theme="dark"] .publications ol.bibliography li .links .btn--soon {
+  --btn-color: #9a9ba3;
+}

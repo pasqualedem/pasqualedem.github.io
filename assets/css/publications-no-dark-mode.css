@@ -385,3 +385,16 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
   -webkit-line-clamp: 3;
   overflow: hidden;
 }
+
+/* Non-link marker in a publication's links row (e.g. "arXiv coming soon") */
+.publications ol.bibliography li .links .btn--soon {
+  --btn-color: #828282;
+  border-style: dashed;
+  cursor: default;
+}
+
+.publications ol.bibliography li .links .btn--soon:hover {
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  box-shadow: none;
+}
