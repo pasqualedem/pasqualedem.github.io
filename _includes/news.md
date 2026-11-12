@@ -2,7 +2,7 @@
 <div class="news-list" data-news-limit="6">
   <div class="news-item">
     <span class="news-date">September 2026</span>
-    <span>Our paper "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design" has been accepted to NeurIPS 2026! <span class="news-links"><a class="chip chip--web" href="https://pasqualedem.github.io/AffinityExplainer/"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a><a class="chip chip--code" href="https://github.com/pasqualedem/AffinityExplainer"><i class="fab fa-github" aria-hidden="true"></i>Code</a></span></span>
+    <span>Our paper "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design" has been accepted to NeurIPS 2026! <span class="news-links"><a class="chip chip--web" href="https://pasqualedem.github.io/AffinityExplainer/"><i class="fas fa-globe" aria-hidden="true"></i>Webpage</a><a class="chip chip--arxiv" href="https://arxiv.org/abs/2511.18163"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a><a class="chip chip--code" href="https://github.com/pasqualedem/AffinityExplainer"><i class="fab fa-github" aria-hidden="true"></i>Code</a></span></span>
   </div>
   <div class="news-item">
     <span class="news-date">July 2026</span>

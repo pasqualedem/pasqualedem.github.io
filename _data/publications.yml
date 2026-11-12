@@ -4,10 +4,10 @@ main:
     authors: <strong>Pasquale De Marinis*</strong>, Uzay Kaymak, Rogier Brussee, Gennaro Vessio, Giovanna Castellano
     conference: Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
     conference_short: NeurIPS 2026
+    pdf: https://arxiv.org/pdf/2511.18163
     code: https://github.com/pasqualedem/AffinityExplainer
     page: https://pasqualedem.github.io/AffinityExplainer/
     image: ./assets/img/affinityexplainer.png
-    others: <span class="btn btn--soon"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv coming soon</span>
     abstract: >
       We introduce Affinity Explainer, the first dedicated interpretability method for matching-based few-shot
       semantic segmentation. By reading the matching scores these models already compute between support and query
