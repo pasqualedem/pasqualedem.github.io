@@ -67,6 +67,23 @@ more:
     doi: https://doi.org/10.1007/978-3-032-31583-0_36
     code: https://github.com/pasqualedem/WeedDiffusion
 
+  - title: "Understanding How MLLMs Describe Artworks Using Token Activation Maps"
+    blurb: "Token Activation Maps reveal which image regions a multimodal LLM looks at while describing an artwork, token by token."
+    authors: N. Fanelli, <strong>P. De Marinis</strong>, R. Scaringi, E. Cetinic, G. Vessio, G. Castellano
+    venue: Pattern Recognition, ICPR 2026 International Workshops, 2026.
+    badge: ICPR-W 2026
+    image: ./assets/img/tokenactivation.png
+    page: https://nicolafan.github.io/tamart/
+    arxiv: https://arxiv.org/abs/2606.27947
+    doi: https://doi.org/10.1007/978-3-032-39385-2_9
+
+  - title: "Towards Real-Time Drone Vision for Road Safety"
+    blurb: "Drone-based vision for monitoring road safety, moving detection toward real-time operation in the field."
+    authors: <strong>P. De Marinis</strong>, S. Cherubini, P. Arcangeli, N. Palombo, V. Iurato, G. Castellano, M. T. Angelillo, G. Vessio
+    venue: Pattern Recognition, ICPR 2026 International Workshops, 2026.
+    badge: ICPR-W 2026
+    doi: https://doi.org/10.1007/978-3-032-39518-4_31
+
   - title: "DistillFSS: Synthesizing Few-Shot Knowledge into a Lightweight Segmentation Model"
     blurb: "Distills support-set knowledge into a lightweight model, enabling fast few-shot segmentation on constrained hardware."
     authors: <strong>P. De Marinis</strong>, P. M. Blok, U. Kaymak, R. Brussee, G. Vessio, G. Castellano
